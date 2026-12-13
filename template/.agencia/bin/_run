@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Ejecuta el comando de test o lint del proyecto. Uso interno: _run test|lint [args...]
+set -u
+kind="$1"; shift
+root="$(cd "$(dirname "$0")/../.." && pwd)"
+cd "$root"
+cmd="$(python3 -c 'import json,sys; print(json.load(open(".agencia/config.json")).get(sys.argv[1], ""))' "$kind" 2>/dev/null)"
+if [ -z "$cmd" ]; then
+  if [ "$kind" = test ]; then
+    if [ -f pyproject.toml ] || [ -f setup.py ] || [ -f pytest.ini ]; then cmd="python3 -m pytest -q"
+    elif [ -f package.json ]; then cmd="npm test --silent --"
+    elif [ -f Cargo.toml ]; then cmd="cargo test"
+    elif [ -f go.mod ]; then cmd="go test ./..."
+    fi
+  else
+    if [ -f pyproject.toml ] && command -v ruff >/dev/null; then cmd="ruff check ."
+    elif [ -f package.json ]; then cmd="npm run lint --if-present --"
+    elif [ -f Cargo.toml ]; then cmd="cargo clippy -- -D warnings"
+    elif [ -f go.mod ]; then cmd="go vet ./..."
+    fi
+  fi
+fi
+if [ -z "$cmd" ]; then
+  if [ "$kind" = test ]; then echo "AgencIA: no hay comando de test. Configúralo en .agencia/config.json" >&2; exit 3; fi
+  echo "AgencIA: sin linter configurado"; exit 0
+fi
+echo "\$ $cmd $*"
+eval "$cmd" '"$@"'

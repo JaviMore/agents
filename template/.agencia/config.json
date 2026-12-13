@@ -1,0 +1,42 @@
+{
+  "_comment": "Configuración de AgencIA para este proyecto. Deja test/lint vacíos para autodetectar (Python, Node, Rust, Go).",
+  "test": "",
+  "lint": "",
+  "test_globs": [
+    "tests/**",
+    "test/**",
+    "**/tests/**",
+    "**/__tests__/**",
+    "**/testdata/**",
+    "**/test_*.py",
+    "**/*_test.py",
+    "**/conftest.py",
+    "**/*.test.js",
+    "**/*.test.ts",
+    "**/*.test.jsx",
+    "**/*.test.tsx",
+    "**/*.test.mjs",
+    "**/*.test.cjs",
+    "**/*.spec.js",
+    "**/*.spec.ts",
+    "**/*.spec.jsx",
+    "**/*.spec.tsx",
+    "**/*_test.go"
+  ],
+  "manifests": [
+    "**/package.json",
+    "**/package-lock.json",
+    "**/pnpm-lock.yaml",
+    "**/yarn.lock",
+    "**/pyproject.toml",
+    "**/requirements*.txt",
+    "**/uv.lock",
+    "**/poetry.lock",
+    "**/Pipfile",
+    "**/Pipfile.lock",
+    "**/Cargo.toml",
+    "**/Cargo.lock",
+    "**/go.mod",
+    "**/go.sum"
+  ]
+}
