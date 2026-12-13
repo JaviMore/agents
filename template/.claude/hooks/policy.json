@@ -1,0 +1,38 @@
+{
+  "_comment": "Límites por agente. Orden de evaluación al escribir: 'except' permite, 'deny' bloquea, 'write' permite, y lo demás se bloquea. @tests y @manifests salen de .agencia/config.json. @memory es la memoria propia del agente. 'bash' lista los grupos de comandos permitidos (ver guard.py).",
+  "protected": [".git/**", ".claude/**", ".agencia/**", "CLAUDE.md"],
+  "agents": {
+    "specker": {
+      "write": ["specs/**/spec.md", "specs/maps/**", "docs/decisions/**", ".agencia/memory/shared.md", "@memory"],
+      "except": ["@memory", ".agencia/memory/shared.md"],
+      "bash": []
+    },
+    "analister": {
+      "write": ["specs/**/tasks.md", "@memory"],
+      "except": ["@memory"],
+      "bash": []
+    },
+    "tester": {
+      "write": ["@tests", "specs/**/test-report.md", "@memory"],
+      "except": ["@memory"],
+      "deny": ["specs/**/spec.md", "specs/**/tasks.md"],
+      "bash": ["test", "lint", "readonly"]
+    },
+    "implementer": {
+      "write": ["**"],
+      "except": ["@memory", "specs/**/impl-notes.md"],
+      "deny": ["@tests", "@manifests", "specs/**", "docs/decisions/**"],
+      "bash": ["test", "lint", "readonly"]
+    },
+    "reviewer": {
+      "write": ["specs/**/review.md", "@memory"],
+      "except": ["@memory"],
+      "bash": ["test", "lint", "verify", "readonly"]
+    },
+    "giter": {
+      "write": ["specs/**/pr.md", ".agencia/state/commit-msg.txt", "@memory"],
+      "except": ["@memory", ".agencia/state/commit-msg.txt"],
+      "bash": ["readonly", "git"]
+    }
+  }
+}
