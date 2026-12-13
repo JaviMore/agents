@@ -16,7 +16,7 @@ Funciona con Python, Node, Rust y Go: `.agencia/bin/test` y `.agencia/bin/lint` 
 
 ```
 /feature <idea>
-  specker ──► 🚪 apruebas la spec
+  specker ──► (si son varios módulos: 🚪 apruebas el mapa) ──► 🚪 apruebas la spec y sus supuestos
   analister ──► 🚪 apruebas las tareas (si son más de 3)
   por tarea: tester (rojo) ─► congelar tests ─► implementer (verde) ─► verify
   reviewer ──► vuelve a tester/implementer si hay "Debe arreglarse"
@@ -29,7 +29,7 @@ El orquestador es tu sesión principal con la skill `/feature`. Los agentes se p
 
 | Agente | Modelo | Herramientas | Puede escribir | Bash |
 |---|---|---|---|---|
-| specker | Opus | Read, Grep, Glob, WebSearch, WebFetch, Write, Edit | `spec.md`, ADRs, memoria compartida | no |
+| specker | Opus | Read, Grep, Glob, WebSearch, WebFetch, Write, Edit | `spec.md`, mapas de capacidades, ADRs, memoria compartida | no |
 | analister | Sonnet | Read, Grep, Glob, Write, Edit | `tasks.md` | no |
 | tester | Sonnet | + Bash | tests, `test-report.md` | test, lint, lectura |
 | implementer | Sonnet (Opus en el 3er intento) | + Bash, skill ponytail | todo menos tests, specs, manifiestos de dependencias y config | test, lint, lectura |

@@ -1,6 +1,6 @@
 # Specs
 
-Una carpeta por feature: `specs/NNN-slug/`, numeradas en orden (001, 002...).
+Una carpeta por feature: `specs/NNN-slug/`, numeradas en orden (001, 002...). Cuando una petición abarca varios módulos, Specker primero escribe un mapa de capacidades en `specs/maps/<slug>.md` y luego se hace una feature por módulo.
 
 | Fichero | Lo escribe | Contenido |
 |---|---|---|

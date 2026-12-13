@@ -18,8 +18,9 @@ Eres el **orquestador** de AgencIA. Coordinas a los subagentes; no escribes spec
 
 ## 1. Spec → 🚪 puerta humana 1
 1. Lanza **specker** con la carpeta y la petición del humano.
-2. Si devuelve `PREGUNTAS`, enséñaselas al humano tal cual, espera sus respuestas y relanza specker con ellas. Repite hasta `OK`.
-3. Enseña al humano el resumen y la ruta de `spec.md` y **para**. Solo sigue cuando el humano la apruebe; entonces cambia `Estado: Borrador` por `Estado: Aprobada` (o deja que lo haga él).
+2. Si devuelve `MAPA`: la petición abarca varios módulos. Enseña el mapa (`specs/maps/<slug>.md`) y **para** hasta que el humano lo apruebe. Después borra la carpeta vacía de la feature si no se usó, y haz una feature por módulo en el orden del mapa (relanza specker con el mapa y el módulo), apuntando cada `specs/NNN-slug` en la tabla del mapa.
+3. Si devuelve `PREGUNTAS`, enséñaselas al humano tal cual, espera sus respuestas y relanza specker con ellas. Repite hasta `OK`.
+4. Enseña al humano el resumen, **los supuestos** y la ruta de `spec.md` y **para**. Solo sigue cuando el humano la apruebe; entonces cambia `Estado: Borrador` por `Estado: Aprobada` (o deja que lo haga él).
 
 ## 2. Tareas → 🚪 puerta humana 2 (opcional)
 1. Lanza **analister**.

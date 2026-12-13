@@ -3,7 +3,7 @@
   "protected": [".git/**", ".claude/**", ".agencia/**", "CLAUDE.md"],
   "agents": {
     "specker": {
-      "write": ["specs/**/spec.md", "docs/decisions/**", ".agencia/memory/shared.md", "@memory"],
+      "write": ["specs/**/spec.md", "specs/maps/**", "docs/decisions/**", ".agencia/memory/shared.md", "@memory"],
       "except": ["@memory", ".agencia/memory/shared.md"],
       "bash": []
     },

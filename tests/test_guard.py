@@ -50,6 +50,8 @@ class GuardTest(unittest.TestCase):
     def test_specker(self):
         self.write("specker", "specs/001-login/spec.md", True)
         self.write("specker", "docs/decisions/0001-db.md", True)
+        self.write("specker", "specs/maps/saas.md", True)
+        self.write("implementer", "specs/maps/saas.md", False)
         self.write("specker", ".agencia/memory/shared.md", True)
         self.write("specker", ".claude/agent-memory/specker/MEMORY.md", True)
         self.write("specker", ".claude/agent-memory/tester/MEMORY.md", False)
