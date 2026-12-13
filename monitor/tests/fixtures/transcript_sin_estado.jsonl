@@ -1,0 +1,2 @@
+{"isSidechain":true,"type":"assistant","message":{"id":"msg_1","role":"assistant","content":[{"type":"text","text":"ESTADO: OK\nantes"}],"usage":{"input_tokens":1,"output_tokens":1}},"uuid":"u1"}
+{"isSidechain":true,"type":"assistant","message":{"id":"msg_2","role":"assistant","content":[{"type":"text","text":"Ultimo mensaje sin bloque final."}],"usage":{"input_tokens":1,"output_tokens":1}},"uuid":"u2"}

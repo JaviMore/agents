@@ -1,0 +1,5 @@
+{"isSidechain":true,"agentId":"a1","type":"user","message":{"role":"user","content":"haz la tarea"},"uuid":"u1"}
+{"isSidechain":true,"agentId":"a1","type":"assistant","message":{"id":"msg_1","role":"assistant","content":[{"type":"text","text":"Intento previo.\nESTADO: BLOQUEADO"}],"usage":{"input_tokens":1,"output_tokens":1}},"uuid":"u2"}
+{"isSidechain":true,"agentId":"a1","type":"user","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t","content":"ok"}]},"uuid":"u3"}
+{"isSidechain":true,"agentId":"a1","type":"assistant","message":{"id":"msg_2","role":"assistant","content":[{"type":"text","text":"Hecho.\n```\nESTADO: OK | BLOQUEADO\n```\nESTADO: OK\nTAREA: T1"}],"usage":{"input_tokens":1,"output_tokens":1}},"uuid":"u4"}
+{"isSidechain":true,"agentId":"a1","type":"user","message":{"role":"user","content":"gracias"},"uuid":"u5"}

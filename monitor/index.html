@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgencIA - Oficina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AgencIA - Oficina</h1>
+  <p id="aviso" aria-live="polite"></p>
+  <p>Sesion: <span id="sesion">-</span> | Total tokens: <span id="total-tokens">0</span></p>
+  <main id="oficina">
+    <section class="hab" data-agente="orquestador" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Orquestador</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="specker" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Specker</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="analister" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Analister</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="tester" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Tester</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="implementer" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Implementer</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="reviewer" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Reviewer</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="giter" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Giter</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+    <section class="hab" data-agente="visitantes" tabindex="0" data-estado="inactivo">
+      <h2 data-campo="nombre">Visitantes</h2>
+      <div class="escena"><span class="pj" aria-hidden="true"></span><span class="mesa" aria-hidden="true"></span><span class="bocadillo" role="img" aria-label="esperando permiso"></span></div>
+      <p>Estado: <span data-campo="estado">inactivo</span></p>
+      <p>Tokens: <span data-campo="tokens">0</span></p>
+    </section>
+  </main>
+  <h2>Registro</h2>
+  <ul id="registro"></ul>
+  <script src="app.js"></script>
+</body>
+</html>
